@@ -240,10 +240,26 @@ h2 {
   .study-card, .format-card, .use-card { display: block; padding: 0.12in 0; border: 0; border-top: 1px solid #ddd; border-radius: 0; background: #fff !important; break-inside: avoid-page; }
   a { color: #111; text-decoration: none; }
 }
+.home-link {
+  margin: 0 0 0.9rem;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.home-link a {
+  color: var(--muted);
+  text-decoration: none;
+}
+.home-link a:hover,
+.home-link a:focus-visible {
+  color: var(--ink);
+  text-decoration: underline;
+}
 </style>
 </head>
 <body>
 <main class="page">
+  <nav class="home-link" aria-label="Biblioteca"><a href="../">← Biblioteca</a></nav>
   <header class="hero">
     <div class="eyebrow">Cristianismo Centrado en el Evangelio</div>
     <h1>Serie de estudios</h1>
