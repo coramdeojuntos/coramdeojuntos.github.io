@@ -68,6 +68,11 @@ ol.parts li:last-child { border-bottom: 1px solid var(--rule); }
 ol.parts .n { font-family: var(--display); font-size: 22px; color: var(--muted); line-height: 1.2; }
 ol.parts b { display: block; font-weight: 600; }
 ol.parts span { color: var(--muted); font-size: 15.5px; }
+/* each part title jumps to its part; the sticky top bar shouldn't cover the part's heading */
+ol.parts a { color: var(--accent-text); text-decoration: none; }
+ol.parts a b { color: inherit; }
+ol.parts a:hover, ol.parts a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.part { scroll-margin-top: 80px; }
 
 /* Full chart */
 .chart svg { display: block; width: 100%; height: auto; }
@@ -311,11 +316,11 @@ dl.gloss dd { margin: 2px 0 0; font-size: 15.5px; }
 
   <h4>The five parts</h4>
   <ol class="parts">
-    <li><span class="n">1</span><div><b>Before Christ</b><span>Chosen before time, sinful at birth, dead in sin</span></div></li>
-    <li><span class="n">2</span><div><b>Coming to Christ</b><span>The gospel heard, the Spirit at work, turning to Jesus</span></div></li>
-    <li><span class="n">3</span><div><b>The cross: once for all</b><span>What God does the moment you believe</span></div></li>
-    <li><span class="n">4</span><div><b>Growing in Christ</b><span>The everyday life of a Christian</span></div></li>
-    <li><span class="n">5</span><div><b>Death and the life to come</b><span>Going home, and the day Christ returns</span></div></li>
+    <li><span class="n">1</span><div><a href="#part-1"><b>Before Christ</b></a><span>Chosen before time, sinful at birth, dead in sin</span></div></li>
+    <li><span class="n">2</span><div><a href="#part-2"><b>Coming to Christ</b></a><span>The gospel heard, the Spirit at work, turning to Jesus</span></div></li>
+    <li><span class="n">3</span><div><a href="#part-3"><b>The cross: once for all</b></a><span>What God does the moment you believe</span></div></li>
+    <li><span class="n">4</span><div><a href="#part-4"><b>Growing in Christ</b></a><span>The everyday life of a Christian</span></div></li>
+    <li><span class="n">5</span><div><a href="#part-5"><b>Death and the life to come</b></a><span>Going home, and the day Christ returns</span></div></li>
   </ol>
 
   <section class="station oneverse" style="--c: var(--glory); --ct: var(--glory-text)">
@@ -486,7 +491,7 @@ dl.gloss dd { margin: 2px 0 0; font-size: 15.5px; }
 </article>
 
 <!-- ============ PART 1 ============ -->
-<article class="sheet part p1">
+<article class="sheet part p1" id="part-1">
   <header class="part-head">
     <p class="eyebrow">Part 1</p>
     <h2>Before Christ</h2>
@@ -560,7 +565,7 @@ dl.gloss dd { margin: 2px 0 0; font-size: 15.5px; }
 </article>
 
 <!-- ============ PART 2 ============ -->
-<article class="sheet part p2">
+<article class="sheet part p2" id="part-2">
   <header class="part-head">
     <p class="eyebrow">Part 2</p>
     <h2>Coming to Christ</h2>
@@ -633,7 +638,7 @@ dl.gloss dd { margin: 2px 0 0; font-size: 15.5px; }
 </article>
 
 <!-- ============ PART 3 ============ -->
-<article class="sheet part p3">
+<article class="sheet part p3" id="part-3">
   <header class="part-head">
     <p class="eyebrow">Part 3</p>
     <h2>The cross: once for all</h2>
@@ -933,7 +938,7 @@ dl.gloss dd { margin: 2px 0 0; font-size: 15.5px; }
 </article>
 
 <!-- ============ PART 4 ============ -->
-<article class="sheet part p4">
+<article class="sheet part p4" id="part-4">
   <header class="part-head">
     <p class="eyebrow">Part 4</p>
     <h2>Growing in Christ</h2>
@@ -1157,7 +1162,7 @@ dl.gloss dd { margin: 2px 0 0; font-size: 15.5px; }
 </article>
 
 <!-- ============ PART 5 ============ -->
-<article class="sheet part p5">
+<article class="sheet part p5" id="part-5">
   <header class="part-head">
     <p class="eyebrow">Part 5</p>
     <h2>Death and the life to come</h2>
