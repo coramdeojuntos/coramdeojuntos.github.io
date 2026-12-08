@@ -5,7 +5,7 @@ This folder is ready to publish as a GitHub Pages site.
 Structure:
 
 - `index.html` - homepage listing the studies
-- `estudio-01/index.html` - the current study page
+- `evangelio-con-claridad/es/` - *El evangelio con claridad*, the six-session study series (the old `estudio-…` addresses forward there)
 - `.nojekyll` - tells GitHub Pages to serve the files as-is
 
 Typical GitHub Pages setup:
